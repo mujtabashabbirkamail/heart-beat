@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">For You 💝</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Moments</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#message">Message</a>
+            </div>
+        </div>
+    </nav>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="typing-text">Some feelings are better expressed this way...</h1>
+            <p class="subtitle">Because sometimes words aren't enough</p>
+            <div class="heart-pulse">❤️</div>
+            <button class="cta-btn" onclick="scrollToSection('about')">
+                Let's Begin <i class="fas fa-arrow-down"></i>
+            </button>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Special Moments</h2>
+            <div class="moments-grid">
+                <div class="moment-card">
+                    <div class="moment-icon">😊</div>
+                    <h3>Your Smile</h3>
+                    <p>The way your eyes light up when you smile... it's my favorite view.</p>
+                </div>
+                <div class="moment-card">
+                    <div class="moment-icon">⭐</div>
+                    <h3>Your Energy</h3>
+                    <p>You have this amazing energy that makes everything better.</p>
+                </div>
+                <div class="moment-card">
+                    <div class="moment-icon">💬</div>
+                    <h3>Our Conversations</h3>
+                    <p>Every chat with you feels special and stays with me.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Beautiful Things</h2>
+            <div class="photo-grid">
+                <div class="photo-item" style="background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba')">
+                    <div class="photo-overlay">Like a sunset, but warmer</div>
+                </div>
+                <div class="photo-item" style="background-image: url('https://images.unsplash.com/photo-1518895949257-7621c3c786d7')">
+                    <div class="photo-overlay">Fragile yet strong</div>
+                </div>
+                <div class="photo-item" style="background-image: url('https://images.unsplash.com/photo-1536677813196-8fed27bcecdc')">
+                    <div class="photo-overlay">Always shining bright</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="message" class="message">
+        <div class="container">
+            <h2 class="section-title">A Simple Request</h2>
+            <div class="message-box">
+                <div class="envelope" onclick="openEnvelope()">
+                    <div class="envelope-flap"></div>
+                    <div class="letter">
+                        <h3>Dear Special One,</h3>
+                        <p>Getting to know you has been wonderful. I admire your spirit, your kindness, and the way you see the world.</p>
+                        <p>If you're reading this... would you like to grab coffee sometime? No pressure, just good conversation. 😊</p>
+                        <div class="response-buttons">
+                            <button class="yes-btn" onclick="showResponse('yes')">Yes! ☕</button>
+                            <button class="maybe-btn" onclick="showResponse('maybe')">Maybe later</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>Made with <span class="heartbeat">❤️</span> and courage</p>
+            <p class="footer-note">Just wanted you to know how special you are</p>
+        </div>
+    </footer>
+<div style="text-align: center; margin: 2rem 0; opacity: 0.3;">
+    <a href="?admin=true" style="color: #999; text-decoration: none; font-size: 0.8rem;">
+        Admin
+    </a>
+</div>
+    <div id="responseModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalMessage">
+            </div>
+        </div>
+    </div>
+<section id="proposal" class="proposal">
+    <div class="container">
+        <h2 class="section-title">The Most Important Question</h2>
+        
+        <div class="proposal-container">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>The Beginning</h3>
+                        <p>When I first saw you, something changed</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Getting to Know You</h3>
+                        <p>Every conversation made me admire you more</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>The Realization</h3>
+                        <p>I realized you're not just special, you're everything</p>
+                    </div>
+                </div>
+            </div>
+            <div class="proposal-box">
+                <div class="ring-animation">
+                    <div class="ring">💍</div>
+                </div>
+                
+                <div class="proposal-text">
+                    <h3>My Dearest [yumna],</h3>
+                    <p>These past [time period] have been the most beautiful of my life. With you, every moment feels right, every laugh feels genuine, and every dream feels possible.</p>
+                    
+                    <p class="highlight">You've become my favorite thought, my happiest memory, and my brightest future.</p>
+                    
+                    <p>So today, with all my heart and courage, I want to ask:</p>
+                    
+                    <div class="big-question">
+                        <h2>Will you make me the happiest person and be mine forever?</h2>
+                        <div class="sparkle">✨✨✨</div>
+                    </div>
+                    
+                    <div class="proposal-buttons">
+                        <a href="https://wa.me/+923020328636/?text=yesForever%201%20Clicked">
+                        <button class="need-time" onclick="handleProposalResponse('time')">
+                            Yes, Forever ❤🌹!!!
+                        </button>
+                        </a>
+                       <a href="https://wa.me/+923020328636/?text=button%201%20Clicked">
+                        <button class="need-time" onclick="handleProposalResponse('time')">
+                            I need some time
+                        </button>
+                       </a>
+                        
+                        <button class="as-friend" onclick="handleProposalResponse('friend')">
+                            Let's stay friends
+                        </button>
+                    </div>
+                    
+                    <p class="note"><small>No matter what you choose, I'll always cherish you</small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+    (function(){
+        emailjs.init(mmujtabamshabbir); 
+    })();
+</script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
